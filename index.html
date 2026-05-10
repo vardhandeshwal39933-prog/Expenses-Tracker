@@ -1,0 +1,59 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Expense Tracker</h1>
+      <p class="subtitle">Track spending, income, and savings</p>
+    </header>
+
+    <section class="summary">
+      <div class="card balance-card">
+        <h3>Balance</h3>
+        <p id="balance">₹0</p>
+      </div>
+      <div class="card income-card">
+        <h3>Income</h3>
+        <p id="income">₹0</p>
+      </div>
+      <div class="card expense-card">
+        <h3>Expense</h3>
+        <p id="expense">₹0</p>
+      </div>
+    </section>
+
+    <form id="expenseForm">
+      <input type="text" id="title" placeholder="Title" required />
+      <input type="number" id="amount" placeholder="Amount" min="1" required />
+      <select id="type">
+        <option value="expense">Expense</option>
+        <option value="income">Income</option>
+      </select>
+      <select id="category">
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Salary">Salary</option>
+        <option value="Other">Other</option>
+      </select>
+      <button type="submit">Add</button>
+    </form>
+
+    <div class="toolbar">
+      <button id="clearAll">Clear All</button>
+    </div>
+
+    <h2>Transactions</h2>
+    <ul id="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
